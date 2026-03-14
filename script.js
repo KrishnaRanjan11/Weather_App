@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const errorMessage = document.getElementById("error-message");
 
   // ❗ DO NOT COMMIT REAL API KEY TO GITHUB
-  const API_KEY = "ea64a1d405f83d9c597c4f84039077a6";
+  const API_KEY = "API_KEY_HERE";
 
   getWeatherBtn.addEventListener("click", getWeather);
   cityInput.addEventListener("keypress", (e) => {
